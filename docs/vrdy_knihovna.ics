@@ -6,18 +6,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Knihovna Vrdy – Akce
 BEGIN:VEVENT
-UID:knihovnavrdy-4881865349182848418@vrdy
-DTSTAMP:20261209T185027Z
-SUMMARY:Dřevodílna: Vánoční stromek ze dřeva
-LOCATION:Knihovna F. V. Lorence Vrdy
-DESCRIPTION:Věk 9-12 ZŠ Vrdy 09.12.2026 - 09.12.2026 170 Kč\nWorkshop: Vyrob si vánoční dekoraci!\nZveme všechny tvořivé kluky a holky ze 4.\, 5. a 6. tříd na praktický workshop\, kde si vlastnoručně vyrobí dřevěný vánoční stromek!\nProměňte se na jedno odpoledne v opravdové mistry řemesla! V dílnách polytechnického centra při ZŠ Vrdy si vyzkoušíte práci s opravdovým nářadím a materiálem. Domů si odnesete nejen skvělý pocit z dobře odvedené práce\, ale krásný a vánoční dekoraci - dřevěný stromek\, který vám ozdobí pokojíček.\nCo tě na workshopu čeká?\nPráce s dřevem a nářadím: Naučíš se správně a bezpečně měřit\, řezat\, brousit a spojovat dřevěné díly.\nVlastní design: Stromeček si můžeš dotvořit a ozdobit podle své fantazie.\nCo si vzít s sebou?\nPracovní oblečení\, které se může trochu ušpinit nebo potrhat.\nVšechny materiály\, ochranné pomůcky i nářadí jsou zajištěny na místě.\nCena za workshop je 170 Kč a zahrnuje odborné vedení i materiál.\nOrganizační informace\nKde: Polytechnické centrum ZŠ Vrdy\nPro koho: Žáci 4. – 6. ročníků ZŠ Vrdy\nKapacita: max 8 dětí (z důvodu bezpečnosti a individuálního přístupu v dílnách)\nPřijďte si vyzkoušet\, že práce s dřevem je skvělá zábava a že dokážete vyrobit něco krásnéh pro sebe nebo kamaráda!\nZdroj/obrázek:
-URL:https://www.knihovnavrdy.cz/akce
-DTSTART;TZID=Europe/Prague:20261209T000000
-DTEND;TZID=Europe/Prague:20261210T000000
-END:VEVENT
-BEGIN:VEVENT
-UID:knihovnavrdy-3662799320723006547@vrdy
-DTSTAMP:20261209T185027Z
+UID:knihovnavrdy-7227116074386411216@vrdy
+DTSTAMP:20261210T204518Z
 SUMMARY:Tajemství snímků NASA
 LOCATION:Knihovna 08.01.2027 - 08.01.2027
 DESCRIPTION:Věk 12-99 Knihovna 08.01.2027 - 08.01.2027\nPřednáška „Tajemství snímků NASA“ je oblíbený autorský pořad českého astrofotografa\, popularizátora astronomie a spisovatele Petra Horálka.\nCo skrývají oceněné snímky? Do prestižního výběru Astronomického snímku dne NASA se za jeho existenci od roku 1995 dostalo jen několik Čechů a Slováků. Uspět však více jak dvacetkrát\, to už je úspěch jen hrstky fotografů celého světa. V tuzemsku takového milníku dosáhl zatím jen český astrofotograf Petr Horálek. Více jak čtyřicet úspěšných snímků zobrazuje nejrůznější astronomické jevy a noční pohledy zachycené po celém světě. Co na jednotlivých fotografiích lze uvidět a čím zaujaly editory výběru snímku NASA\, profesory Roberta Nemiroffa a Jerryho Bonnella?\nVíce o jeho tvorbě najdete na oficiálním webu https://www.petrhoralek.com/
@@ -26,8 +16,8 @@ DTSTART;TZID=Europe/Prague:20270108T000000
 DTEND;TZID=Europe/Prague:20270109T000000
 END:VEVENT
 BEGIN:VEVENT
-UID:knihovnavrdy-4145271896209712751@vrdy
-DTSTAMP:20261209T185027Z
+UID:knihovnavrdy-1330013613051287954@vrdy
+DTSTAMP:20261210T204518Z
 SUMMARY:Dřevodílna: Kalendář
 LOCATION:Knihovna F. V. Lorence Vrdy
 DESCRIPTION:Věk 9-12 ZŠ Vrdy 13.01.2027 - 13.01.2027\nWorkshop: Vyrob si svůj přehledný kalendář!\nZveme všechny tvořivé kluky a holky ze 4.\, 5. a 6. tříd na praktický workshop\, kde si vlastnoručně vyrobí dřevěný kalendář!\nProměňte se na jedno odpoledne v opravdové mistry řemesla! V dílnách polytechnického centra při ZŠ Vrdy si vyzkoušíte práci s opravdovým nářadím a materiálem. Domů si odnesete nejen skvělý pocit z dobře odvedené práce\, ale krásný a praktický kalendář\, díky kterému budete mít ve všem přehled.\nCo tě na workshopu čeká?\nPráce s dřevem a nářadím: Naučíš se správně a bezpečně měřit\, řezat\, brousit a spojovat dřevěné díly.\nVlastní design: Kalendář si můžeš dotvořit a ozdobit podle své fantazie.\nCo si vzít s sebou?\nPracovní oblečení\, které se může trochu ušpinit nebo potrhat.\nVšechny materiály\, ochranné pomůcky i nářadí jsou zajištěny na místě.\nCena za workshop je 170 Kč a zahrnuje odborné vedení i materiál.\nOrganizační informace\nKde: Polytechnické centrum ZŠ Vrdy\nPro koho: Žáci 4. – 6. ročníků ZŠ Vrdy\nKapacita: max 8 dětí (z důvodu bezpečnosti a individuálního přístupu v dílnách)\nPřijďte si vyzkoušet\, že práce s dřevem je skvělá zábava a že dokážete vyrobit něco užitečného pro sebe nebo někoho blízkého.\nZdroj/obrázek: www.tvorimeprodeti.cz/
